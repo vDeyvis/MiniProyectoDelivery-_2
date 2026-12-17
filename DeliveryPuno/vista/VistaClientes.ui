@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>VistaClientes</class>
+ <widget class="QWidget" name="VistaClientes">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>870</width>
+    <height>560</height>
+   </rect>
+  </property>
+  <layout class="QVBoxLayout" name="layout25">
+   <item>
+    <widget class="QTableWidget" name="tablaClientes">
+     <property name="editTriggers">
+      <enum>QAbstractItemView::NoEditTriggers</enum>
+     </property>
+     <property name="selectionMode">
+      <enum>QAbstractItemView::SingleSelection</enum>
+     </property>
+     <property name="selectionBehavior">
+      <enum>QAbstractItemView::SelectRows</enum>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="grupoNuevo">
+     <property name="title">
+      <string>Nuevo cliente</string>
+     </property>
+     <layout class="QVBoxLayout" name="layout24">
+      <item>
+       <layout class="QFormLayout" name="form19">
+        <item row="0" column="0">
+         <widget class="QLabel" name="lbl20">
+          <property name="text">
+           <string>Nombre:</string>
+          </property>
+         </widget>
+        </item>
+        <item row="0" column="1">
+         <widget class="QLineEdit" name="editNombre"/>
+        </item>
+        <item row="1" column="0">
+         <widget class="QLabel" name="lbl21">
+          <property name="text">
+           <string>Dirección:</string>
+          </property>
+         </widget>
+        </item>
+        <item row="1" column="1">
+         <widget class="QLineEdit" name="editDireccion"/>
+        </item>
+        <item row="2" column="0">
+         <widget class="QLabel" name="lbl22">
+          <property name="text">
+           <string>GPS X:</string>
+          </property>
+         </widget>
+        </item>
+        <item row="2" column="1">
+         <widget class="QDoubleSpinBox" name="spinX">
+          <property name="suffix">
+           <string> km</string>
+          </property>
+          <property name="maximum">
+           <double>100.0</double>
+          </property>
+         </widget>
+        </item>
+        <item row="3" column="0">
+         <widget class="QLabel" name="lbl23">
+          <property name="text">
+           <string>GPS Y:</string>
+          </property>
+         </widget>
+        </item>
+        <item row="3" column="1">
+         <widget class="QDoubleSpinBox" name="spinY">
+          <property name="suffix">
+           <string> km</string>
+          </property>
+          <property name="maximum">
+           <double>100.0</double>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnRegistrar">
+        <property name="text">
+         <string>Registrar cliente</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>VistaEstablecimientos</class>
+ <widget class="QWidget" name="VistaEstablecimientos">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>870</width>
+    <height>560</height>
+   </rect>
+  </property>
+  <layout class="QHBoxLayout" name="layout18">
+   <item>
+    <layout class="QVBoxLayout" name="layout12">
+     <item>
+      <widget class="QTableWidget" name="tablaEstablecimientos">
+       <property name="editTriggers">
+        <enum>QAbstractItemView::NoEditTriggers</enum>
+       </property>
+       <property name="selectionMode">
+        <enum>QAbstractItemView::SingleSelection</enum>
+       </property>
+       <property name="selectionBehavior">
+        <enum>QAbstractItemView::SelectRows</enum>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QGroupBox" name="grupoNuevo">
+       <property name="title">
+        <string>Nuevo establecimiento</string>
+       </property>
+       <layout class="QVBoxLayout" name="layout11">
+        <item>
+         <layout class="QFormLayout" name="form6">
+          <item row="0" column="0">
+           <widget class="QLabel" name="lbl7">
+            <property name="text">
+             <string>Nombre:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QLineEdit" name="editNombre"/>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="lbl8">
+            <property name="text">
+             <string>Dirección:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QLineEdit" name="editDireccion"/>
+          </item>
+          <item row="2" column="0">
+           <widget class="QLabel" name="lbl9">
+            <property name="text">
+             <string>GPS X:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="1">
+           <widget class="QDoubleSpinBox" name="spinX">
+            <property name="suffix">
+             <string> km</string>
+            </property>
+            <property name="maximum">
+             <double>100.0</double>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="0">
+           <widget class="QLabel" name="lbl10">
+            <property name="text">
+             <string>GPS Y:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="1">
+           <widget class="QDoubleSpinBox" name="spinY">
+            <property name="suffix">
+             <string> km</string>
+            </property>
+            <property name="maximum">
+             <double>100.0</double>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btnRegistrar">
+          <property name="text">
+           <string>Registrar establecimiento</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QVBoxLayout" name="layout17">
+     <item>
+      <widget class="QLabel" name="lblMenu">
+       <property name="text">
+        <string>Menú del establecimiento seleccionado</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QTableWidget" name="tablaMenu">
+       <property name="editTriggers">
+        <enum>QAbstractItemView::NoEditTriggers</enum>
+       </property>
+       <property name="selectionMode">
+        <enum>QAbstractItemView::SingleSelection</enum>
+       </property>
+       <property name="selectionBehavior">
+        <enum>QAbstractItemView::SelectRows</enum>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QGroupBox" name="grupoProducto">
+       <property name="title">
+        <string>Nuevo producto</string>
+       </property>
+       <layout class="QVBoxLayout" name="layout16">
+        <item>
+         <layout class="QFormLayout" name="form13">
+          <item row="0" column="0">
+           <widget class="QLabel" name="lbl14">
+            <property name="text">
+             <string>Producto:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QLineEdit" name="editProducto"/>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="lbl15">
+            <property name="text">
+             <string>Precio:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QDoubleSpinBox" name="spinPrecio">
+            <property name="prefix">
+             <string>S/ </string>
+            </property>
+            <property name="maximum">
+             <double>999.0</double>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btnAgregarProducto">
+          <property name="text">
+           <string>Agregar producto al menú</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

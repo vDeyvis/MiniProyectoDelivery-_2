@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>VistaPedido</class>
+ <widget class="QWidget" name="VistaPedido">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>870</width>
+    <height>560</height>
+   </rect>
+  </property>
+  <layout class="QHBoxLayout" name="layout41">
+   <item>
+    <layout class="QVBoxLayout" name="layout39">
+     <item>
+      <layout class="QFormLayout" name="form34">
+       <item row="0" column="0">
+        <widget class="QLabel" name="lbl35">
+         <property name="text">
+          <string>Cliente:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QComboBox" name="comboCliente"/>
+       </item>
+       <item row="1" column="0">
+        <widget class="QLabel" name="lbl36">
+         <property name="text">
+          <string>Establecimiento:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QComboBox" name="comboEstablecimiento"/>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <widget class="QLabel" name="lblMenu">
+       <property name="text">
+        <string>Menú</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QTableWidget" name="tablaMenu">
+       <property name="editTriggers">
+        <enum>QAbstractItemView::NoEditTriggers</enum>
+       </property>
+       <property name="selectionMode">
+        <enum>QAbstractItemView::SingleSelection</enum>
+       </property>
+       <property name="selectionBehavior">
+        <enum>QAbstractItemView::SelectRows</enum>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <layout class="QHBoxLayout" name="layout37">
+       <item>
+        <widget class="QLabel" name="lblCantidad">
+         <property name="text">
+          <string>Cantidad:</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QSpinBox" name="spinCantidad">
+         <property name="minimum">
+          <number>1</number>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnAgregar">
+         <property name="text">
+          <string>Agregar al carrito</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <widget class="QLabel" name="lblCarrito">
+       <property name="text">
+        <string>Carrito</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QTableWidget" name="tablaCarrito">
+       <property name="editTriggers">
+        <enum>QAbstractItemView::NoEditTriggers</enum>
+       </property>
+       <property name="selectionMode">
+        <enum>QAbstractItemView::SingleSelection</enum>
+       </property>
+       <property name="selectionBehavior">
+        <enum>QAbstractItemView::SelectRows</enum>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <layout class="QHBoxLayout" name="layout38">
+       <item>
+        <widget class="QPushButton" name="btnQuitar">
+         <property name="text">
+          <string>Quitar</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="lblSubtotal">
+         <property name="text">
+          <string>Subtotal: S/ 0.00</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnConfirmar">
+       <property name="text">
+        <string>Confirmar orden</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QVBoxLayout" name="layout40">
+     <item>
+      <widget class="QLabel" name="lblEstado">
+       <property name="text">
+        <string>Sin orden en curso</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QProgressBar" name="barraEstado">
+       <property name="maximum">
+        <number>3</number>
+       </property>
+       <property name="value">
+        <number>0</number>
+       </property>
+       <property name="textVisible">
+        <bool>false</bool>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="lblPasos">
+       <property name="text">
+        <string>Pendiente  →  Preparando  →  En camino  →  Entregado</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPlainTextEdit" name="textoSeguimiento">
+       <property name="readOnly">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnAvanzar">
+       <property name="text">
+        <string>Avanzar estado</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
